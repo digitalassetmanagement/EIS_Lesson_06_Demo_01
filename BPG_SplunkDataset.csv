@@ -1,0 +1,7 @@
+Index Name,Event Type,Severity,Severity Category,Malware Name,Tag
+network_events,login,normal,normal priority,,
+network_events,error,critical,high priority,,
+network_events,warning,medium,normal priority,,
+network_events,access_denied,critical,high priority,,
+network_events,malware_alert,critical,high priority,Trojan.Win32.Generic,trojan
+network_events,info,low,normal priority,,
